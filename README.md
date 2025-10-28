@@ -16,3 +16,5 @@ as accuracy, precision, recall, F1-score, confusion matrix, and ROC curve, in or
 evaluate the suitability of the models for addressing the problem.
 
 The dataset is available online : https://www.kaggle.com/datasets/aryashah2k/nfuqnidsv2-network-intrusion-detection-dataset/
+
+https://hdl.handle.net/10889/30572
